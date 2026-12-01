@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Enseo provides hotel technology solutions that connect guests, staff, and property operations through a unified platform. Their offerings include in‑room entertainment, managed Wi‑Fi, telephony, hotel TV, and comprehensive property monitoring services. Enseo serves ownership groups, independent hotels, casino & gaming venues, hotel management companies, and brand franchises, delivering integrated connectivity, revenue‑generating amenities, and operational insights to enhance guest experiences and drive business growth.
+Enseo provides hotel technology solutions, delivering connected experiences for hospitality venues including hotels, resorts, casinos, and management companies. Their platform offers in‑room entertainment, managed Wi‑Fi, telephony, TV marketing, employee safety tools, property monitoring, and a suite of managed services, all aimed at creating personalized, high‑value guest experiences and operational efficiencies.
 
-**Areas:** Company · Hospitality · Technology · In-room Entertainment · Managed Services
+**Areas:** Company · Hospitality · Technology · Hotel · Solutions
 
 ## Enseo on APIs.io
 
 Everything profiled for Enseo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/enseo/](https://apis.io/providers/enseo/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Enseo API](https://apis.io/apis/enseo/enseo-api/) — API information for Enseo hotel technology platform
 
 ### Published properties
 
@@ -94,11 +98,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 8.7** — minimal · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 9.6** — minimal · rubric 0.30.0 · scored 2026-12-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 50.0 |
+| Discoverability | 58.9 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
